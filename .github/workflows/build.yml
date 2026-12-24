@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
       - name: Download source
@@ -38,4 +38,5 @@ jobs:
           name: Vein-Sim-Horizon
           path: source/vein-sim-voltplus/target/horizon-mod/*.hmod
           if-no-files-found: error
-concurrency: 
+concurrency:
+             
